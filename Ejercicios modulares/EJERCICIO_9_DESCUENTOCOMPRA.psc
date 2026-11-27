@@ -1,33 +1,33 @@
+
 /// Determinar el descuento aplicado a una compra y mostrar el precio final.
 
-Funcion precio<-precio_producto
-	Escribir "Defina un precio"
-	leer precio
+Funcion precio <- price
+	precio<-35000
 FinFuncion
-Funcion descuento<-definir_descuento
-	Escribir "Defina un descuento (en %)"
-	Leer descuento
+
+Funcion descuento <- discount
+	descuento<-0.4
 FinFuncion
-Funcion resultado<-operacion(precio,descuento)
-	resultado<-descuento/100
+
+
+Funcion operacion <- operador(precio,descuento)
+	operacion<-precio*descuento
 FinFuncion
-Funcion compra<-enviar(resultado,precio)
-	compra=precio-resultado
+
+Funcion factura<-facturacion(precio,descuento,operacion)
+	Escribir "RESUMEN DE TU COMPRA";
+	Escribir "PRECIO SIN DESCUENTO: "+ConvertirATexto(precio);
+	Escribir "DESCUENTO: "+ConvertirATexto(descuento*100)+"%";
+	Escribir "-------------------------------------------------"
+	Escribir "PRECIO CON DESCUENTO: "+ConvertirATexto(precio-operacion);
 FinFuncion
-Funcion mensaje<-crearmensaje(compra)
-	mensaje="TU TOTAL CON DESCUENTO ES: $"+ConvertirATexto(compra)
-FinFuncion
-Funcion enviarmensaje(mensaje)
-	Escribir mensaje
-FinFuncion
+
 
 
 Algoritmo EJERCICIO_9_DESCUENTOCOMPRA
-	precio<-precio_producto
-	descuento<-definir_descuento
-	resultado<-operacion(precio,descuento)
-	compra<-enviar(resultado,precio)
-	mensaje<-crearmensaje(compra)
-	enviarmensaje(mensaje)
-	
+	precio<-price
+	descuento<-discount
+	operacion <- operador(precio,descuento)
+	factura<-facturacion(precio,descuento,operacion)
 FinAlgoritmo
+
