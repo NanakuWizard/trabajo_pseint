@@ -13,6 +13,10 @@ Funcion tabla<-mostrartabla
 	Escribir "CLORO: $2400"
 	Escribir "ACEITE: $5000"
 	Escribir "=============================================="
+	
+	Escribir "Presione cualquier tecla para continuar"
+	Esperar Tecla
+	Borrar Pantalla
 FinFuncion
 
 Funcion cant_jabon<-preguntarjabones
@@ -31,12 +35,14 @@ Funcion cant_aceite<-preguntaraceite
 FinFuncion
 
 Funcion venta_total<-mostrar_ventatotal(venta_jabon  , venta_cloro  , venta_aceite )
+	Borrar Pantalla
 	
 	Escribir  "========== VENTA TOTAL ==================";
 	Escribir "TOTAL EN JABÓN: $"+ConvertirATexto(venta_jabon)
 	Escribir "TOTAL EN CLORO: $"+ConvertirATexto(venta_cloro);
 	Escribir "TOTAL EN ACEITE: $"+ConvertirATexto(venta_aceite);
 	Escribir "======================================="
+	Escribir "TOTAL: $" +ConvertirATexto(venta_jabon+venta_cloro+venta_aceite)
 FinFuncion
 
 Funcion coste_decompra<-mostrar_costecompra(coste_jabon  ,coste_cloro, coste_aceite)
@@ -44,7 +50,8 @@ Funcion coste_decompra<-mostrar_costecompra(coste_jabon  ,coste_cloro, coste_ace
 	Escribir "TOTAL EN JABÓN: $"+ConvertirATexto(coste_jabon)
 	Escribir "TOTAL EN CLORO: $"+ConvertirATexto(coste_cloro);
 	Escribir "TOTAL EN ACEITE: $"+ConvertirATexto(coste_aceite);
-	Escribir "========================================="
+	Escribir "======================================================"
+	Escribir "TOTAL: $" +ConvertirATexto(coste_jabon+coste_cloro+coste_aceite)
 FinFuncion
 
 Funcion ganancias_netas<-mostrar_gananciasnetas(coste_jabon ,coste_cloro  ,coste_aceite  ,venta_jabon , venta_cloro  ,venta_aceite) 
